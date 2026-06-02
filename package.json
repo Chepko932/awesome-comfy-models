@@ -1,0 +1,11 @@
+{
+  "name": "awesome-comfy-models",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A curated list of tools and resources for managing model files in ComfyUI.",
+  "repository": "comfy-vault/awesome-comfy-models",
+  "license": "CC0-1.0",
+  "scripts": {
+    "test": "awesome-lint"
+  }
+}

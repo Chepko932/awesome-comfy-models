@@ -1,0 +1,40 @@
+name: Suggest an entry
+description: Propose a tool or resource for the list.
+labels: [entry]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-sentence description
+      description: Factual, ends with a period, no marketing words.
+      placeholder: ComfyUI node that deduplicates LoRA files by content hash.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Model Managers
+        - Civitai Sync and Download Tools
+        - Workflow Tools
+        - CLIs and Helpers
+        - MCP Servers and Agent Integrations
+        - Guides and Articles
+        - References
+    validations:
+      required: true
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: Fit
+      options:
+        - label: This manages, finds, or documents ComfyUI model files (not image generation), and the link works.
+          required: true

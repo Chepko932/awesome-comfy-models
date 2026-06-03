@@ -33,7 +33,6 @@ generation.
 ## Civitai Sync and Download Tools
 
 - [civitai-downloader](https://github.com/ashleykleynhans/civitai-downloader) - Python script that downloads Civitai models to a chosen path using an API key.
-- [civitai-python](https://github.com/civitai/civitai-python) - Official Civitai Python client for the generator API, supporting model-linked requests (no declared license).
 - [Civicomfy](https://github.com/MoonGoblinDev/Civicomfy) - ComfyUI node that downloads Civitai models directly via URL or model ID.
 - [comfy-asset-downloader](https://github.com/ServiceStack/comfy-asset-downloader) - Downloads Hugging Face and Civitai assets referenced in a ComfyUI workflow JSON.
 - [comfyui-model-downloader (ciri)](https://github.com/ciri/comfyui-model-downloader) - ComfyUI node that downloads models from Hugging Face or direct URLs into the correct folder.
@@ -57,7 +56,7 @@ generation.
 
 ## MCP Servers and Agent Integrations
 
-- [comfyui-mcp (artokun)](https://github.com/artokun/comfyui-mcp) - MCP server and Claude Code plugin for workflow execution and model management in ComfyUI (no declared license).
+- [comfyui-mcp (artokun)](https://github.com/artokun/comfyui-mcp) - MCP server / Claude Code plugin whose tools include listing and managing ComfyUI models (no declared license).
 - [comfyui-mcp-server (joenorton)](https://github.com/joenorton/comfyui-mcp-server) - Lightweight Python MCP server that exposes ComfyUI workflow execution to AI agents.
 - [comfy-vault-mcp](https://github.com/Chepko932/comfy-vault-mcp) - MCP server exposing comfy-vault's model tools to Claude and Codex.
 
@@ -72,7 +71,7 @@ generation.
 
 ## References
 
-- [Civitai ModelHashType enum](https://github.com/civitai/civitai/blob/main/src/shared/utils/prisma/enums.ts) - Canonical source defining Civitai's AutoV1, AutoV2, AutoV3, SHA256, and CRC32 hash types.
+- [Civitai ModelHashType enum](https://github.com/civitai/civitai/blob/main/src/shared/utils/prisma/enums.ts) - Canonical source defining Civitai's AutoV1, AutoV2, AutoV3, SHA256, CRC32, and BLAKE3 hash types.
 - [ComfyUI extra_model_paths example](https://github.com/comfyanonymous/ComfyUI/blob/master/extra_model_paths.yaml.example) - Annotated YAML showing every folder key used for multi-path model configuration.
 - [How to calculate AutoV1](https://github.com/orgs/civitai/discussions/153) - Discussion documenting AutoV1 as a SHA256 of a 64 KB chunk, truncated to eight hex characters.
 - [Models — ComfyUI Documentation](https://docs.comfy.org/development/core-concepts/models) - Official docs on model folder structure, extra_model_paths.yaml, and supported extensions.

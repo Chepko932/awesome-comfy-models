@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidelines
+    url: https://github.com/Chepko932/awesome-comfy-models/blob/main/contributing.md
+    about: How to suggest an entry and what belongs on the list.

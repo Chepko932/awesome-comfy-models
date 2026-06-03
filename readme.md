@@ -22,7 +22,7 @@ generation.
 
 - [AIGODLIKE-ComfyUI-Studio](https://github.com/AIGODLIKE/AIGODLIKE-ComfyUI-Studio) - Improves model-loading in ComfyUI and generates model thumbnail previews (no declared license).
 - [comfy-cli](https://github.com/Comfy-Org/comfy-cli) - Official command-line tool to install and launch ComfyUI and download, list, or remove models.
-- [comfy-vault](https://github.com/comfy-vault/comfy-vault) - Standalone CLI that finds unused models and broken LoRAs in a ComfyUI install.
+- [comfy-vault](https://github.com/Chepko932/comfy-vault) - Standalone CLI that finds unused models and broken LoRAs in a ComfyUI install.
 - [ComfyDownloader](https://github.com/mogurt/ComfyDownloader) - Cross-platform desktop app for downloading and organising ComfyUI models.
 - [ComfyUI-Lora-Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) - Organises and previews LoRA models with Civitai metadata sync and workflow integration.
 - [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) - Installs, removes, enables, and disables custom nodes, and includes a model-install hub.
@@ -59,7 +59,7 @@ generation.
 
 - [comfyui-mcp (artokun)](https://github.com/artokun/comfyui-mcp) - MCP server and Claude Code plugin for workflow execution and model management in ComfyUI (no declared license).
 - [comfyui-mcp-server (joenorton)](https://github.com/joenorton/comfyui-mcp-server) - Lightweight Python MCP server that exposes ComfyUI workflow execution to AI agents.
-- [comfy-vault-mcp](https://github.com/comfy-vault/comfy-vault-mcp) - MCP server exposing comfy-vault's model tools to Claude and Codex.
+- [comfy-vault-mcp](https://github.com/Chepko932/comfy-vault-mcp) - MCP server exposing comfy-vault's model tools to Claude and Codex.
 
 ## Guides and Articles
 
